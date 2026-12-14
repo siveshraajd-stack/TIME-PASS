@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NoNet Arena</title><link rel="stylesheet" href="style.css"></head><body>
+<header><button class="logo" data-go="home">NoNet Arena</button><span id="net">Solo mode</span></header>
+<main>
+<section id="home">
+ <h1>No signal.<br>Game on.</h1>
+ <div class="menu">
+  <button class="key pink" data-go="zap">Word invaders<small>Blast words before they land</small></button>
+  <button class="key pink" data-solo="sprint">Solo sprint<small>Beat your own ghost</small></button>
+  <button class="key yellow" data-solo="daily">Daily challenge<small>Same text for everyone today</small></button>
+  <button class="key cyan" data-solo="code">Code sprint<small>Type real C++</small></button>
+  <button class="key lime" data-go="lobby">Play with friends<small>Battle, raid or tug of war</small></button>
+  <button class="key" data-go="bug">Bug hunt<small>Spot the broken line</small></button>
+  <button class="key" data-go="dots">Dots and boxes<small>Two players, one screen</small></button>
+ </div>
+</section>
+<section id="lobby">
+ <h2>Friends arena</h2><p id="join"></p>
+ <label>Your name <input id="name" maxlength="14"></label>
+ <ul id="who"></ul>
+ <button class="key pink" data-start="battle">Start battle</button>
+ <button class="key cyan" data-start="raid">Start boss raid</button>
+ <button class="key yellow" data-start="tug">Start tug of war</button>
+</section>
+<section id="play">
+ <div class="hud"><b id="wpm">0 wpm</b><b id="acc">100%</b><b id="combo">Combo 0</b></div>
+ <div id="boss"><span id="face">👾</span><div class="bar"><i id="hp"></i></div></div>
+ <div id="track"></div>
+ <p id="text"></p>
+ <input id="type" type="password" autocomplete="off" autocapitalize="off" placeholder="Tap here and type">
+ <p id="msg" role="status"></p>
+ <div id="kb"></div>
+</section>
+<section id="zap"><p id="zinfo"></p><canvas id="cv" width="600" height="420"></canvas><input id="ztype" type="password" autocomplete="off" placeholder="Type the falling words"><button class="key" id="zagain">Restart</button></section>
+<section id="bug"><h2>Bug hunt</h2><p id="bugInfo"></p><div id="code"></div></section>
+<section id="dots"><h2>Dots and boxes</h2><p id="turn"></p><div id="grid"></div><button class="key" id="again">New game</button></section>
+</main>
+<script src="app.js"></script><script src="games.js"></script><script src="invaders.js"></script></body></html>
